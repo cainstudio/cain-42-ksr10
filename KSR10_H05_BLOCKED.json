@@ -1,0 +1,18 @@
+{
+ "schema": "cain42.ksr10.h05.blocked.v1",
+ "study": "KSR-10",
+ "hypothesis": "H05",
+ "at": "2026-12-01T21:17:06Z",
+ "status": "BLOCKED",
+ "reason": "The KSR-9 reduced run was unsealed. Its raw file artifacts/ksr9/KSR9_RAW.json now contains a different run's schema (arm/gens; no WQ admissions), and KSR9_RESULT.json carries no per-generation rows. The admitted wired-Q candidate/parent programs needed for H05 are no longer recoverable from source.",
+ "why_this_matters": "An unsealed exploratory run is not immutable; a concurrent process overwrote its raw rows. H05 cannot be scored on data that no longer exists.",
+ "verdict": "BLOCKED \u2014 no H05 result, no separation claim, no public claim.",
+ "next": "Re-run the reduced KSR-9 campign under an isolated, sealed bundle (fresh salts, raw rows checksummed and copied into the sealed bundle) before running H05. Do not reconstruct rows from memory.",
+ "honesty": [
+  "No result was fabricated.",
+  "H05 remains NOT_TESTED.",
+  "AGI: NOT ESTABLISHED",
+  "RSI: EXPERIMENTAL",
+  "LEVEL E: NOT ESTABLISHED"
+ ]
+}
